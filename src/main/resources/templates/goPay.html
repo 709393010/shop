@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>订单确认</title>
+    <style>
+        body{
+            background: #DCDCDC;
+        }
+        .d1{
+            margin: 0 auto;
+            width: 600px;
+            height: 400px;
+            background: #fff;
+        }
+        .d2{
+            margin: 0 auto;
+            padding-top: 40px;
+            width: 400px;
+            height: 360px;
+        }
+    </style>
+</head>
+<body>
+    <div class="d1">
+        <div class="d2">
+            <div>
+                <span style="font-size:30px;" th:text="${p.commname}"></span>
+            </div>
+            <div>
+                <div><p>支付方式</p></div>
+                <div style="padding-left: 30px;"><img th:src="@{/static/images/bg1.jpg}" width="60"; alt="图片"></div>
+            </div>
+            <div>
+                <p>付款</p>
+                <span style="color: #FF3333; font-size: 35px;" th:text="${'￥'+p.thinkmoney }"></span>
+            </div>
+            <div style="float:right; padding-top: 50px; padding-right: 50px;">
+                <form id="payForm"  method="post" th:action="@{/alipay/gopay}">
+                    <input type="hidden" name="orderid" th:value="${order.id}" />
+                    <input style="font-size: 20px; background: #007fff" type="submit" value="支付">
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

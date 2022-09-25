@@ -1,0 +1,71 @@
+Manifest-Version: 1.0
+Main-Class: com.ShopsApplication
+Class-Path: libs/lombok-1.16.20.jar libs/jnr-unixsocket-0.8.jar libs/shi
+ ro-crypto-hash-1.4.0.jar libs/tomcat-juli-8.5.27.jar libs/spring-boot-s
+ tarter-logging-1.5.10.RELEASE.jar libs/thymeleaf-expression-processor-1
+ .1.3.jar libs/ezmorph-1.0.6.jar libs/spring-boot-starter-websocket-1.5.
+ 10.RELEASE.jar libs/spring-websocket-4.3.14.RELEASE.jar libs/hk2-utils-
+ 2.5.0-b32.jar libs/commons-compress-1.9.jar libs/jackson-datatype-hiber
+ nate5-2.9.6.jar libs/javax.ws.rs-api-2.0.1.jar libs/jersey-apache-conne
+ ctor-2.22.2.jar libs/jaxb-impl-2.1.jar libs/shiro-event-1.4.0.jar libs/
+ httpcore-4.4.9.jar libs/spring-webmvc-4.3.14.RELEASE.jar libs/shiro-web
+ -1.4.0.jar libs/stax-api-1.0-2.jar libs/mybatis-plus-core-2.1.6.jar lib
+ s/aliyun-java-sdk-core-4.0.3.jar libs/commons-beanutils-1.9.3.jar libs/
+ jnr-constants-0.8.7.jar libs/shiro-core-1.4.0.jar libs/mybatis-spring-1
+ .3.2.jar libs/shiro-crypto-core-1.4.0.jar libs/classmate-1.3.4.jar libs
+ /logback-classic-1.1.11.jar libs/hk2-api-2.5.0-b32.jar libs/unbescape-1
+ .1.5.RELEASE.jar libs/javax.mail-1.5.6.jar libs/spring-web-4.3.14.RELEA
+ SE.jar libs/spring-boot-autoconfigure-1.5.10.RELEASE.jar libs/jnr-enxio
+ -0.9.jar libs/asm-5.0.3.jar libs/commons-codec-1.10.jar libs/jnr-ffi-2.
+ 0.3.jar libs/activation-1.1.1.jar libs/velocity-engine-core-2.1.jar lib
+ s/thymeleaf-extras-shiro-2.0.0.jar libs/osgi-resource-locator-1.0.1.jar
+  libs/jnr-posix-3.0.12.jar libs/spring-aop-4.3.14.RELEASE.jar libs/jul-
+ to-slf4j-1.7.25.jar libs/jersey-media-json-jackson-2.25.1.jar libs/jers
+ ey-entity-filtering-2.25.1.jar libs/jta-1.1.jar libs/javax.annotation-a
+ pi-1.2.jar libs/jackson-datatype-guava-2.8.10.jar libs/asm-tree-5.0.3.j
+ ar libs/thymeleaf-layout-dialect-2.2.2.jar libs/thymeleaf-spring4-3.0.9
+ .RELEASE.jar libs/slf4j-api-1.7.25.jar libs/groovy-2.4.13.jar libs/jffi
+ -1.2.9-native.jar libs/thymeleaf-3.0.9.RELEASE.jar libs/mysql-connector
+ -java-8.0.16.jar libs/aopalliance-repackaged-2.5.0-b32.jar libs/c3p0-0.
+ 9.5.2.jar libs/hk2-locator-2.5.0-b32.jar libs/bcprov-jdk15on-1.52.jar l
+ ibs/spring-jdbc-4.3.14.RELEASE.jar libs/attoparser-2.0.4.RELEASE.jar li
+ bs/spring-messaging-4.3.14.RELEASE.jar libs/spring-tx-4.3.14.RELEASE.ja
+ r libs/bcpkix-jdk15on-1.52.jar libs/spring-boot-starter-jdbc-1.5.10.REL
+ EASE.jar libs/mybatis-plus-2.1.6.jar libs/log4j-over-slf4j-1.7.25.jar l
+ ibs/junit-4.12.jar libs/logback-core-1.1.11.jar libs/docker-client-8.9.
+ 0.jar libs/commons-collections-3.2.2.jar libs/commons-lang3-3.8.1.jar l
+ ibs/druid-1.1.8.jar libs/jackson-annotations-2.8.0.jar libs/protobuf-ja
+ va-3.6.1.jar libs/shiro-crypto-cipher-1.4.0.jar libs/shiro-config-core-
+ 1.4.0.jar libs/json-20160810.jar libs/hamcrest-core-1.3.jar libs/asm-an
+ alysis-5.0.3.jar libs/gson-2.8.2.jar libs/jersey-guava-2.25.1.jar libs/
+ mchange-commons-java-0.2.11.jar libs/shiro-config-ogdl-1.4.0.jar libs/j
+ ersey-client-2.25.1.jar libs/commons-io-2.5.jar libs/spring-core-4.3.14
+ .RELEASE.jar libs/javax.inject-2.5.0-b32.jar libs/aspectjweaver-1.8.13.
+ jar libs/shiro-lang-1.4.0.jar libs/httpclient-4.5.5.jar libs/guava-20.0
+ .jar libs/jcl-over-slf4j-1.7.25.jar libs/asm-commons-5.0.3.jar libs/Hik
+ ariCP-java6-2.3.13.jar libs/mybatis-plus-support-2.1.6.jar libs/tomcat-
+ annotations-api-8.5.27.jar libs/alipay-sdk-java-3.7.4.ALL.jar libs/spri
+ ng-boot-1.5.10.RELEASE.jar libs/jaxb-core-2.1.14.jar libs/jackson-datab
+ ind-2.8.10.jar libs/spring-context-4.3.14.RELEASE.jar libs/spring-boot-
+ starter-mail-1.5.10.RELEASE.jar libs/spring-boot-starter-aop-1.5.10.REL
+ EASE.jar libs/commons-logging-1.1.1.jar libs/asm-util-5.0.3.jar libs/li
+ bs/tomcat-embed-el-8.5.27.jar libs/joda-time-2.3.jar libs/json-lib-2.4-
+ jdk15.jar libs/spring-boot-starter-thymeleaf-1.5.10.RELEASE.jar libs/sp
+ ring-expression-4.3.14.RELEASE.jar libs/javassist-3.21.0-GA.jar libs/co
+ mmons-lang-2.5.jar libs/spring-context-support-4.3.14.RELEASE.jar libs/
+ tomcat-embed-core-8.5.27.jar libs/jffi-1.2.9.jar libs/jackson-jaxrs-jso
+ n-provider-2.8.10.jar libs/mybatis-plus-generate-2.1.6.jar libs/shiro-s
+ pring-1.4.0.jar libs/mybatis-spring-boot-autoconfigure-1.3.3.jar libs/j
+ nr-x86asm-1.0.2.jar libs/jboss-logging-3.3.1.Final.jar libs/validation-
+ api-1.1.0.Final.jar libs/spring-beans-4.3.14.RELEASE.jar libs/tomcat-em
+ bed-websocket-8.5.27.jar libs/jackson-core-2.8.10.jar libs/jackson-modu
+ le-jaxb-annotations-2.8.10.jar libs/jackson-jaxrs-base-2.8.10.jar libs/
+ spring-boot-starter-1.5.10.RELEASE.jar libs/quartz-2.3.0.jar libs/sprin
+ g-boot-starter-tomcat-1.5.10.RELEASE.jar libs/jersey-common-2.25.1.jar 
+ libs/fastjson-1.2.38.jar libs/snakeyaml-1.17.jar libs/spring-boot-devto
+ ols-1.5.10.RELEASE.jar libs/spring-boot-starter-web-1.5.10.RELEASE.jar 
+ libs/jsqlparser-1.1.jar libs/jaxb-api-2.1.jar libs/hibernate-validator-
+ 5.3.6.Final.jar libs/tomcat-jdbc-8.5.27.jar libs/libs/shiro-cache-1.4.0
+ .jar libs/libs/mybatis-3.4.6.jar libs/mybatis-spring-boot-starter-1.3.3
+ .jar
+
