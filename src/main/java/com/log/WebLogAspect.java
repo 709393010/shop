@@ -14,7 +14,7 @@ package com.log;//package com.log;
 //import java.util.Enumeration;
 //
 ///**
-// * @Author hlt
+// * @Author majq
 // * @Date 2019/12/11 13:41
 // */
 ////全局日志管理
