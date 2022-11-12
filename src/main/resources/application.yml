@@ -19,15 +19,15 @@ spring:
 
   datasource:
     #本地数据库
-#    username: root
-#    password: root
-#    url: jdbc:mysql://127.0.0.1:3306/shop?serverTimezone=Asia/Shanghai&characterEncoding=utf8&useUnicode=true&useSSL=false
-#    driver-class-name: com.mysql.cj.jdbc.Driver
-    #阿里云服务器地址
     username: root
     password: root
-    url: jdbc:mysql://139.224.197.67:3306/shop?serverTimezone=Asia/Shanghai
+    url: jdbc:mysql://127.0.0.1:3306/shop?serverTimezone=Asia/Shanghai&characterEncoding=utf8&useUnicode=true&useSSL=false
     driver-class-name: com.mysql.cj.jdbc.Driver
+    #阿里云服务器地址
+#    username: root
+#    password: root
+#    url: jdbc:mysql://139.224.197.67:3306/shop?serverTimezone=Asia/Shanghai
+#    driver-class-name: com.mysql.cj.jdbc.Driver
     #指定数据源
     type: com.alibaba.druid.pool.DruidDataSource
 
