@@ -28,7 +28,7 @@ public class DruidConfig {
         ServletRegistrationBean bean=new ServletRegistrationBean(new StatViewServlet(),"/druid/*");
         Map<String,String> initParams=new HashMap<>();
         initParams.put("loginUsername","admin");
-        initParams.put("loginPassword","admin233215");
+        initParams.put("loginPassword","admin");
         initParams.put("allow","");//默认允许ip访问
         initParams.put("deny","");
         bean.setInitParameters(initParams);

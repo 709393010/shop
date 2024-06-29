@@ -66,7 +66,7 @@ public class LoginController {
         response.setHeader("Pragma", "no-cache");
         response.setHeader("Cache-Control", "no-cache");
         response.setDateHeader("Expires", 0);
-        ValidateCode vCode = new ValidateCode(820, 200, 5, 80);
+        ValidateCode vCode = new ValidateCode(820, 200, 4, 100);
         vCode.write(response.getOutputStream());
     }
 
