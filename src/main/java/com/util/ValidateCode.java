@@ -121,7 +121,7 @@ public class ValidateCode {
         return buffImg;
     }
 
-    public static String getCode() {
+    public static synchronized  String getCode() {
         return code;
     }
 

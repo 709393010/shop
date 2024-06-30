@@ -60,13 +60,14 @@ public class LoginController {
      * 图片验证码
      */
     @RequestMapping(value = "/images", method = {RequestMethod.GET, RequestMethod.POST})
-    public void images(HttpServletResponse response) throws IOException {
+    public void images(HttpServletResponse response, HttpSession session) throws IOException {
         response.setContentType("image/jpeg");
         //禁止图像缓存。
         response.setHeader("Pragma", "no-cache");
         response.setHeader("Cache-Control", "no-cache");
         response.setDateHeader("Expires", 0);
         ValidateCode vCode = new ValidateCode(820, 200, 4, 100);
+        session.setAttribute(session.getId(), ValidateCode.getCode());
         vCode.write(response.getOutputStream());
     }
 
@@ -192,7 +193,8 @@ public class LoginController {
         String password = login.getPassword();
         String vercode = login.getVercode();
         UsernamePasswordToken token;
-        if (!ValidateCode.code.equalsIgnoreCase(vercode)) {
+        String code = (String) session.getAttribute(session.getId());
+        if (!code.equalsIgnoreCase(vercode)) {
             return new ResultVo(false, StatusCode.ERROR, "请输入正确的验证码");
         }
         //输入的是用户名

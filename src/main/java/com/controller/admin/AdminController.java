@@ -58,7 +58,8 @@ public class AdminController {
         String password=login.getPassword();
         String vercode=login.getVercode();
         UsernamePasswordToken token;
-        if(!ValidateCode.code.equalsIgnoreCase(vercode)){
+        String code = (String) session.getAttribute(session.getId());
+        if(!code.equalsIgnoreCase(vercode)){
             return new ResultVo(false,StatusCode.ERROR,"请输入正确的验证码");
         }
         //判断输入的账号是否手机号

@@ -52,15 +52,16 @@ function submitlogin() {
         });
         $("#vercode").focus();
         return;
-    } else if (vercode.length != 5) {
-        layer.tips("请输入正确验证码", '#vercode', {
-            tips: [1, "#FF5722"],
-            tipsMore: !1,
-            time: 1300
-        });
-        $("#vercode").focus();
-        return;
     }
+    // else if (vercode.length != 5) {
+    //     layer.tips("请输入正确验证码", '#vercode', {
+    //         tips: [1, "#FF5722"],
+    //         tipsMore: !1,
+    //         time: 1300
+    //     });
+    //     $("#vercode").focus();
+    //     return;
+    // }
     $("#submitlg").addClass("layui-btn-disabled");
     $("#submitlg").attr("disabled", true);
     var object = new Object(); //创建一个存放数据的对象
