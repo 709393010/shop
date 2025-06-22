@@ -154,8 +154,7 @@ public class LoginController {
             return new ResultVo(false, StatusCode.ERROR, "用户名已存在，请换一个吧");
         }
 
-        System.out.println(code);
-        if (code.equalsIgnoreCase(vercode)) {//验证码正确
+        if (StringUtils.endsWithIgnoreCase(code, vercode)) {//验证码正确
             //盐加密
             String passwords = new Md5Hash(password, "Campus-shops").toString();
             String userid = KeyUtil.genUniqueKey();

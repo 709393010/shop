@@ -4,7 +4,7 @@
 
   <!-- 添加好友 -->
   <insert id="insertFriend" parameterType="com.entity.chat.Friends">
-    insert into friends (id,userid,fuserid) values (#{id},#{userid},#{fuserid})
+    insert into friends (userid,fuserid) values (#{userid},#{fuserid})
   </insert>
   <!-- 判断双方是否是好友 -->
   <select id="JustTwoUserIsFriend" resultType="java.lang.Integer" parameterType="com.entity.chat.Friends">

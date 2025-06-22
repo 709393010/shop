@@ -25,7 +25,7 @@ public class Friends implements Serializable {
     /**
      * 好友表id
      */
-	private String id;
+	private int id;
     /**
      * 用户id
      */
