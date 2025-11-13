@@ -105,10 +105,11 @@
             <version>1.1.8</version>
         </dependency>
         <!-- https://mvnrepository.com/artifact/mysql/mysql-connector-java -->
+        <!--     建议使用 8.0.23 及以上版本,修复了部分公钥检索问题   -->
         <dependency>
             <groupId>mysql</groupId>
             <artifactId>mysql-connector-java</artifactId>
-            <version>8.0.16</version>
+            <version>8.0.23</version>
         </dependency>
 
         <!-- mybatis-plus -->

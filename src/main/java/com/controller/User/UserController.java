@@ -188,8 +188,8 @@ public class UserController {
             login.setUsername(username);
             Login login1 = loginService.userLogin(login);
             //如果该用户名对应有用户
-            if (!StringUtils.isEmpty(login1)){
-                return new ResultVo(false, StatusCode.ERROR, "该用户名已存在");
+            if (StringUtils.isEmpty(login1)){
+                return new ResultVo(false, StatusCode.ERROR, "该用户名不存在");
             }
             login.setUserid(userid);
             //修改登录表中用户名
